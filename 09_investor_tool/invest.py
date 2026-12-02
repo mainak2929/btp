@@ -14,7 +14,7 @@ on the out-of-sample years 2020-2025 (10_max_utility/results/winners.csv).
 It applies exactly the rules that were back-tested in folders 01-06 and 08: the same target,
 the same way of splitting the instalment, the same rebalancing rule. The data is the thesis
 table (to Dec 2025) plus the 2026 month-end fund NAVs (08_forward_test/raw/
-amfi_month_end_nav_2026_live.csv, currently to Oct 2026), so the plan is for the next month (Nov 2026).
+amfi_month_end_nav_2026_live.csv, currently to Nov 2026), so the plan is for the next month (Dec 2026).
 
 First version: a command-line tool. It will later be refined into a website.
 Educational output from a back-test, not investment advice.

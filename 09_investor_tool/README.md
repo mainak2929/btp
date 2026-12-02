@@ -51,8 +51,8 @@ Today that is the **Fixed Optimized SIP** for all three profiles (see [`10_max_u
 ```
 Strategy : Fixed Optimized SIP (08): Liquid 10%, Nifty/Gold by ½ risk parity + ½ max Sharpe
 Chosen as: your choice (--strategy)
-Plan for : Nov 2026 instalment of ₹10,000
-Data     : month-end returns up to Oct 2026; target fitted in Feb 2026 on the previous 120 months
+Plan for : Dec 2026 instalment of ₹10,000
+Data     : month-end returns up to Nov 2026; target fitted in Feb 2026 on the previous 120 months
 
        Target You hold now Buy this month (₹) After buying
 Nifty   39.8%        42.6%                  0        40.8%
@@ -71,7 +71,7 @@ These are the same functions the back-test used. The tool's target is the one th
 back-test would use (checked in `tests/`).
 
 ```
-month   = last data month + 1                                  (Nov 2026)
+month   = last data month + 1                                  (Dec 2026)
 target  = fitted in the most recent February on the 120 months before it
 buy     = pro-rata (w × amount)  or  smart split (fill gaps first)   ← sip/engine.py _smart_split
 if band rule and max |share − target| > 5%:  trade everything back to target

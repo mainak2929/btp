@@ -1,4 +1,4 @@
-# 2026 data check (Jan – Oct 2026)
+# 2026 data check (Jan – Nov 2026)
 
 Month-end NAVs (last trading day) from the AMFI daily NAV archive, mirrored at github.com/captn3m0/historical-mf-data, built exactly like the 2020–2025 table. These months are used only to plan the next instalment (tool and website), not in any back-test.
 
@@ -16,6 +16,7 @@ Month-end NAVs (last trading day) from the AMFI daily NAV archive, mirrored at g
 | Aug 2026 | -1.16% | -1.14% | +8.80% | +8.81% | +0.54% | +0.54% |
 | Sep 2026 | -6.06% | -6.02% | -4.82% | -4.80% | +0.48% | +0.48% |
 | Oct 2026 | +1.93% | +1.95% | -5.24% | -5.22% | +0.45% | +0.45% |
+| Nov 2026 | +13.46% | +13.47% | -10.74% | -10.72% | +0.57% | +0.58% |
 
 Largest monthly gap: Nifty 0.03%, Gold 0.20%, Liquid 0.02%.
 

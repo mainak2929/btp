@@ -34,7 +34,7 @@ For each horizon, every SIP of that length that fits inside Feb 2010 – Dec 202
 | Equity SIP | 4.6% | 13.9% | 16.4% | ₹1,519,142 | ₹2,482,928 | ₹2,829,373 | 0 of 72 |
 | Optimized SIP | 7.2% | 7.9% | 9.9% | ₹1,734,285 | ₹1,807,177 | ₹2,006,139 | 0 of 72 |
 
-## 2. Live check: what actually happened, Jan – Oct 2026
+## 2. Live check: what actually happened, Jan – Nov 2026
 
 Same funds as the 2020-2025 data, published after the study's cut-off. Nothing here was used to build or choose a strategy.
 
@@ -50,16 +50,17 @@ Same funds as the 2020-2025 data, published after the study's cut-off. Nothing h
 | Aug 2026 | -1.2% | +8.8% | +0.5% |
 | Sep 2026 | -6.1% | -4.8% | +0.5% |
 | Oct 2026 | +1.9% | -5.2% | +0.5% |
+| Nov 2026 | +13.5% | -10.7% | +0.6% |
 
-₹10,000 on the 1st of each month, Jan – Oct 2026 (₹100,000 paid in), value on 31 Oct 2026:
+₹10,000 on the 1st of each month, Jan – Nov 2026 (₹110,000 paid in), value on 30 Nov 2026:
 
 | Strategy | Value | Profit | Profit % of money paid in |
 |---|---|---|---|
-| Risk-parity SIP | ₹100,563 | +₹563 | +0.6% |
-| Optimized SIP | ₹100,546 | +₹546 | +0.5% |
-| Max-Sharpe SIP | ₹100,529 | +₹529 | +0.5% |
-| Equal-weight SIP | ₹97,503 | −₹2,497 | -2.5% |
-| 60/20/20 annual rebal | ₹96,913 | −₹3,087 | -3.1% |
-| Equity SIP | ₹96,027 | −₹3,973 | -4.0% |
-| Fixed Optimized SIP | ₹95,748 | −₹4,252 | -4.3% |
+| Equity SIP | ₹120,282 | +₹10,282 | +9.3% |
+| 60/20/20 annual rebal | ₹113,365 | +₹3,365 | +3.1% |
+| Risk-parity SIP | ₹111,311 | +₹1,311 | +1.2% |
+| Optimized SIP | ₹111,166 | +₹1,166 | +1.1% |
+| Max-Sharpe SIP | ₹111,021 | +₹1,021 | +0.9% |
+| Equal-weight SIP | ₹108,754 | −₹1,246 | -1.1% |
+| Fixed Optimized SIP | ₹105,758 | −₹4,242 | -3.9% |
 
